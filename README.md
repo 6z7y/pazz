@@ -7,7 +7,7 @@ A simple command-line password generator written in C++.
 Clone the repository:
 
 ```sh
-git clone https://github.com/USERNAME/pazz.git
+git clone https://github.com/6z7y/pazz.git
 cd pazz
 sudo make install
 ```
